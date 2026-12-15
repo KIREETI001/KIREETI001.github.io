@@ -2,7 +2,7 @@
    SITE CONTENT: edit this file to update the portfolio.
    - Images live in /images. To change a photo, replace the file
      (keep the same name) or point "cover"/"src" at a new file.
-   - "rank" (and placement for hackathons) controls left-to-right order.
+   - "rank" (and wallRank for hackathons) controls left-to-right order.
    - Placeholders in [brackets] still need real values.
    ============================================================ */
 
@@ -60,13 +60,85 @@ const STATUS = {
 // "featured": true puts a project in the Projects gallery.
 const PROJECTS = [
   {
+    "slug": "sih-2026",
+    "rank": 1,
+    "featured": true,
+    "title": "Meraki",
+    "team": "Meraki",
+    "category": "hackathon",
+    "event": "Singapore–India Hackathon 2026",
+    "organiser": "SMU IIE, AICTE, India’s Ministry of Education Innovation Cell and TiE Singapore",
+    "placement": 2,
+    "wallRank": 1,
+    "label": "1st runner-up",
+    "sub": "Sustainability & Climate Action",
+    "prize": "Merit Award",
+    "date": "2026-11",
+    "summary": "Helps farmer groups decide what to plant and how much to grow by matching buyer demand with available land and expected yields.",
+    "result": "2nd place · Sustainability & Climate Action · Merit Award",
+    "role": "Full-stack development, machine learning and systems integration",
+    "teamSize": 6,
+    "stack": [
+      "Python",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "ESP32",
+      "Vercel",
+      "Render",
+      "GitHub Actions"
+    ],
+    "repo": "https://github.com/jyoti430/Meraki",
+    "demo": "https://lnkd.in/p/g2vEjGEQ",
+    "demoLabel": "NTU announcement",
+    "body": [
+      [
+        "Problem",
+        "By the time a farmer finds a buyer after harvest, it’s too late to change the crop or the quantity. We wanted Indian smallholder farmers to see what buyers needed before committing land to a crop."
+      ],
+      [
+        "What we built",
+        "Meraki helps Farmer Producer Organisations (FPOs) turn exporter requests into planting plans across farms. Groups can compare expected supply with demand, coordinate quality checks and deliveries, and invite bids for harvested produce or future supply."
+      ],
+      [
+        "My contribution",
+        "I connected public agricultural datasets to the crop planning workspace and built an experimental yield model using synthetic farm data. I also built a sensor gateway and dashboard to monitor conditions inside produce crates."
+      ],
+      [
+        "Integration and testing",
+        "I integrated the FPO and exporter portals with the trading API and connected the Vercel frontend to Render. Using simulated lots, I tested both types of auction from bidding through automatic closure and confirmation by both parties."
+      ],
+      [
+        "Result",
+        "I represented NTU Singapore on a six-person team from India and Singapore. We earned the Merit Award in Sustainability & Climate Action at the 36-hour final in November 2026. The event brought together 120 students in 20 teams."
+      ]
+    ],
+    "cover": "images/sih-02-fpo-overview.png",
+    "gallery": [
+      {
+        "src": "images/sih-03-planting-plan-after-reply.png",
+        "caption": "The planting plan compares buyer demand with planned supply across farms.",
+        "fit": "contain"
+      },
+      {
+        "src": "images/sih-06-exporter-overview.png",
+        "caption": "Exporters track requests, sample reviews and auctions in one place.",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
     "slug": "dlw-2026",
+    "rank": 2,
+    "featured": true,
     "title": "TrustGuard",
     "team": "AI of Spades",
     "category": "hackathon",
     "event": "DLW Datathon 2026",
     "organiser": "MLDA",
     "placement": 1,
+    "wallRank": 2,
     "label": "1st place",
     "sub": "Track 2 · Financial fraud detection",
     "prize": "A monitor for each team member",
@@ -124,6 +196,7 @@ const PROJECTS = [
     "event": "Escendo Make-a-thon 2025",
     "organiser": "Garage@EEE",
     "placement": 3,
+    "wallRank": 6,
     "label": "3rd place",
     "sub": "2nd runner-up",
     "prize": "S$500",
@@ -182,6 +255,7 @@ const PROJECTS = [
     "event": "iNTUition v11.0 2025",
     "organiser": "IEEE NTU Student Branch",
     "placement": 3,
+    "wallRank": 5,
     "label": "3rd place",
     "sub": "2nd runner-up · iNTUition Track",
     "prize": "S$500",
@@ -241,6 +315,7 @@ const PROJECTS = [
     "event": "IdeasJam 2026",
     "organiser": "Garage@EEE",
     "placement": "Sponsor's Choice",
+    "wallRank": 3,
     "sub": "IHH Healthcare",
     "prize": "S$1,000",
     "date": "2026-01",
@@ -304,6 +379,7 @@ const PROJECTS = [
     "event": "PSA Code Sprint 2025",
     "organiser": "PSA",
     "placement": "Special Prize",
+    "wallRank": 4,
     "sub": "Video side contest",
     "prize": "S$200",
     "date": "2025-10",
@@ -356,6 +432,7 @@ const PROJECTS = [
     "event": "DLW Datathon: Lifeline 2025",
     "organiser": "MLDA",
     "placement": "Finalist",
+    "wallRank": 7,
     "finalist": true,
     "date": "2025-10",
     "summary": "Classifies cardiotocography readings as normal, suspect or pathologic, comparing four models.",
@@ -405,7 +482,7 @@ const PROJECTS = [
   },
   {
     "slug": "ally",
-    "rank": 1,
+    "rank": 3,
     "featured": true,
     "title": "ALLY · Caregiver Co-Pilot",
     "category": "passion",
@@ -468,7 +545,7 @@ const PROJECTS = [
   },
   {
     "slug": "icce",
-    "rank": 5,
+    "rank": 7,
     "featured": true,
     "title": "DigestAR & Wind Turbine AR Explorer",
     "category": "school",
@@ -536,7 +613,7 @@ const PROJECTS = [
   },
   {
     "slug": "pixelproof",
-    "rank": 2,
+    "rank": 4,
     "featured": true,
     "title": "PixelProof · AI-image detector",
     "category": "hackathon",
@@ -605,7 +682,7 @@ const PROJECTS = [
   },
   {
     "slug": "hackorg",
-    "rank": 3,
+    "rank": 5,
     "featured": true,
     "title": "HackOrg · Deadline radar",
     "category": "passion",
@@ -653,7 +730,7 @@ const PROJECTS = [
   },
   {
     "slug": "eee-copilot",
-    "rank": 4,
+    "rank": 6,
     "featured": true,
     "title": "NTU Academic & Career Co-Pilot",
     "category": "passion",
@@ -703,7 +780,7 @@ const PROJECTS = [
   },
   {
     "slug": "jaga",
-    "rank": 6,
+    "rank": 8,
     "featured": true,
     "title": "JAGA · Fall detection for seniors",
     "category": "hackathon",
@@ -756,7 +833,7 @@ const PROJECTS = [
   },
   {
     "slug": "pengo",
-    "rank": 7,
+    "rank": 9,
     "featured": true,
     "title": "Rule-based POS tagger for Pengo",
     "category": "school",

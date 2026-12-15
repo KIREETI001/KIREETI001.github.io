@@ -23,7 +23,7 @@ $("featuredGrid").innerHTML=PROJECTS.filter(p=>p.featured).sort(byRank).map(p=>c
 
 const TIER={1:{k:"gold",n:"1st place"},2:{k:"silver",n:"2nd place"},3:{k:"bronze",n:"3rd place"}};
 const tierOf=p=>{const t=TIER[p.placement]||{k:"honour",n:String(p.placement)};return {k:t.k,n:p.label||t.n}};
-const rankOf=p=>typeof p.placement==="number"?p.placement:(p.finalist?5:4);
+const rankOf=p=>p.wallRank??(typeof p.placement==="number"?p.placement:(p.finalist?5:4));
 function pic(p,label){return p.cover
   ?`<div class="photo has-img"><img src="${p.cover}" alt="${esc(ttl(p.title))} at ${esc(p.event||"")}" style="object-position:${p.pos||"50% 50%"}" loading="lazy"></div>`
   :`<div class="photo"><span>${esc(p.coverNote||label)}</span></div>`}
