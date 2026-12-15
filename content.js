@@ -114,8 +114,14 @@ const PROJECTS = [
         "I represented NTU Singapore on a six-person team from India and Singapore. We earned the Merit Award in Sustainability & Climate Action at the 36-hour final in November 2026. The event brought together 120 students in 20 teams."
       ]
     ],
-    "cover": "images/sih-02-fpo-overview.png",
+    "cover": "images/sih-2026-cover.jpg",
+    "certificate": "sih-2026-merit.pdf",
     "gallery": [
+      {
+        "src": "images/sih-02-fpo-overview.png",
+        "caption": "Farmer groups compare buyer demand and expected yields across crops.",
+        "fit": "contain"
+      },
       {
         "src": "images/sih-03-planting-plan-after-reply.png",
         "caption": "The planting plan compares buyer demand with planned supply across farms.",

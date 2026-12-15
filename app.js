@@ -88,7 +88,7 @@ function open(slug){
     ${p.lessons?`<div class="lessons"><h4>${esc(p.lessonsTitle||"Lessons learnt")}</h4><ol>${p.lessons.map(([t,d])=>`<li><b>${esc(t)}</b> ${esc(d)}</li>`).join("")}</ol>${p.strengths?`<p class="kept"><b>What held up.</b> ${esc(p.strengths)}</p>`:""}</div>`:""}
     ${p.gallery?`<div class="gal">${p.gallery.map(g=>`<figure><div class="photo has-img"><img src="${g.src}" alt="${esc(g.caption)}" loading="lazy" style="object-position:${g.pos||"50% 50%"};object-fit:${g.fit||"cover"}"></div><figcaption>${esc(g.caption)}</figcaption></figure>`).join("")}</div>`
       :""}
-    <div class="btns">${p.repo?`<a class="btn primary" href="${p.repo}" target="_blank" rel="noopener">View code on GitHub</a>`:`<span class="repo-note">${esc(p.repoNote||"Code isn't public.")}</span>`}${p.demo?`<a class="btn" href="${p.demo}" target="_blank" rel="noopener">${esc(p.demoLabel||"Live demo")}</a>`:""}</div>`;
+    <div class="btns">${p.repo?`<a class="btn primary" href="${p.repo}" target="_blank" rel="noopener">View code on GitHub</a>`:`<span class="repo-note">${esc(p.repoNote||"Code isn't public.")}</span>`}${p.certificate?`<a class="btn" href="${esc(p.certificate)}" target="_blank" rel="noopener">Merit certificate (PDF)</a>`:""}${p.demo?`<a class="btn" href="${p.demo}" target="_blank" rel="noopener">${esc(p.demoLabel||"Live demo")}</a>`:""}</div>`;
   veil.hidden=false; document.body.style.overflow="hidden";
   $("closeD").addEventListener("click",close); $("closeD").focus();
 }
