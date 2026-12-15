@@ -68,7 +68,7 @@ const PROJECTS = [
     "status": "building",
     "lastUpdated": "Dec 2026",
     "summary": "Students predict what AI-generated code will do, run it in a browser and explain where their predictions went wrong.",
-    "result": "Live course pilot · IE4727 Web Application Design",
+    "result": "Finalist · NTU Teaching and Learning Transformation Challenge",
     "role": "Full-stack development and AI integration",
     "stack": [
       "TypeScript",
