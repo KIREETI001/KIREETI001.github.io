@@ -76,7 +76,7 @@ function open(slug){
   lastFocus=document.activeElement;
   const extra=p.category==="hackathon"?[["Event",p.event],["Team",p.team||"—"],["Organiser",p.organiser],["Placement",p.label||p.placement],["Prize",p.prize||"—"]]
     :p.category==="school"?[["Module",p.module]]:[["Status",STATUS[p.status].n],["Last updated",p.lastUpdated]];
-  const facts=[...extra,["Role",p.role],["Team size",p.teamSize],["Stack",p.stack.join(", ")]];
+  const facts=[...extra,["Role",p.role],...(p.teamSize?[["Team size",p.teamSize]]:[]),["Stack",p.stack.join(", ")]];
   sheet.innerHTML=`<div class="top"><div>${chip(p)}<h3 id="dTitle">${esc(ttl(p.title))}</h3></div>
     <button class="btn" id="closeD" type="button">Close</button></div>
     ${p.video?"":p.cover?`<div class="photo has-img" style="aspect-ratio:16/9"><img src="${p.cover}" alt="${esc(ttl(p.title))}" style="object-position:${p.pos||"50% 50%"}"></div>`:`<div class="photo" style="aspect-ratio:16/8"><span>${esc(p.coverNote||"Cover photo")}</span></div>`}

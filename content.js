@@ -60,6 +60,47 @@ const STATUS = {
 // "featured": true puts a project in the Projects gallery.
 const PROJECTS = [
   {
+    "slug": "groundtruth",
+    "title": "GroundTruth",
+    "category": "passion",
+    "featured": true,
+    "rank": 2.5,
+    "status": "building",
+    "lastUpdated": "Dec 2026",
+    "summary": "Students predict what AI-generated code will do, run it in a browser and explain where their predictions went wrong.",
+    "result": "Live course pilot · IE4727 Web Application Design",
+    "role": "Full-stack development and AI integration",
+    "stack": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Google Compute Engine"
+    ],
+    "repoNote": "Source code is private.",
+    "demo": "https://studio.136-85-68-63.sslip.io/",
+    "demoLabel": "Open live pilot",
+    "cover": "images/groundtruth.png",
+    "body": [
+      [
+        "The question",
+        "Can a student explain why a piece of AI-generated code works? I built GroundTruth so that students can test their understanding before they rely on the output."
+      ],
+      [
+        "Student workflow",
+        "Students commit to a prediction, inspect what actually happens in a browser and explain the difference. A course-specific AI assistant offers hints when they get stuck."
+      ],
+      [
+        "Teaching tools",
+        "Teachers can review the evidence behind an answer, assess it against a rubric and decide when to release feedback. Class summaries highlight topics worth revisiting."
+      ],
+      [
+        "Current work",
+        "I’m developing the IE4727 pilot. Teachers can create a class and share a code for students to join."
+      ]
+    ]
+  },
+  {
     "slug": "sih-2026",
     "rank": 1,
     "featured": true,
@@ -339,7 +380,7 @@ const PROJECTS = [
       "Supabase",
       "Claude API"
     ],
-    "repo": "https://github.com/KIREETI001/ALLY",
+    "repoNote": "The ALLY repository is no longer available.",
     "cover": "images/ideasjam-2026-cover.jpg",
     "pos": "50% 45%",
     "body": [
@@ -509,7 +550,7 @@ const PROJECTS = [
       "Supabase",
       "Claude API"
     ],
-    "repo": "https://github.com/KIREETI001/ALLY",
+    "repoNote": "The ALLY repository is no longer available.",
     "demo": "https://the-first-spark.vercel.app",
     "demoLabel": "CareSpark demo (earlier version)",
     "body": [
